@@ -27,14 +27,10 @@ new-year-countdown/
 
 ## Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/new-year-countdown.git](https://github.com/your-username/new-year-countdown.git)
-   ```
-2. Open the project folder:
-   ```bash
-   cd new-year-countdown
-   ```
-3. Open `index.html` in your browser (or use the **Live Server** extension in VS Code).
+1. Clone the repository
+git clone https://github.com/DevSood12/NewYear-27-Timer.git
 
-No build tools or dependencies are required.
+2. Navigate to the project folder
+cd NewYear-27-Timer
+
+
