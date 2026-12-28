@@ -1,36 +1,75 @@
-# New Year 2027 Countdown & Fireworks
+# 🎆 New Year 2027 Countdown & Fireworks
 
-A minimal, responsive countdown web app featuring interactive HTML5 Canvas fireworks. It counts down to New Year 2027 in local time, launches automatic fireworks at midnight, and lets you click anywhere on the screen to fire off bursts at any time.
+A minimal and interactive New Year countdown website built using **HTML, CSS, and JavaScript**. The application displays a live countdown to New Year 2027 with interactive HTML5 Canvas fireworks. Users can click anywhere on the screen to launch colourful fireworks, while an automatic celebration mode starts when the countdown reaches zero.
 
-## Features
+## ✨ Features
 
-- **Live Countdown Timer:** Tracks days, hours, minutes, and seconds using local system time.
-- **Interactive Fireworks:** Click anywhere on the canvas to launch colourful particle bursts with gravity and fading trails.
-- **Celebration Mode:** Automatically updates the title to `"Happy New Year 2027! 🥳🎉"` and starts a continuous fireworks show when the timer hits zero.
-- **Responsive Design:** Adapts cleanly to desktop and mobile screens with a full-viewport canvas and Google Fonts (`Poppins`).
+- 🎉 Live countdown timer displaying days, hours, minutes, and seconds until New Year 2027.
+- 🎆 Interactive fireworks that launch when users click anywhere on the screen.
+- ✨ Canvas-based particle animations with gravity and fading trails.
+- 🥳 Automatic celebration mode when the countdown reaches zero.
+- 🎊 Displays a "Happy New Year 2027! 🥳🎉" greeting at midnight.
+- 📱 Responsive design for desktop and mobile screens.
+- 🌐 Google Fonts integration using Poppins.
 
-## Tech Stack
+## 🛠️ Technologies Used
 
-- **HTML5** (Canvas API)
-- **CSS3** (Flexbox, Grid, `clamp()`)
-- **Vanilla JavaScript** (ES6+, `requestAnimationFrame`)
+- **HTML5** – Website structure and Canvas API.
+- **CSS3** – Styling, responsive layouts, Flexbox, Grid, and animations.
+- **JavaScript (ES6+)** – Countdown logic, event handling, and fireworks generation.
+- **Canvas API** – Rendering interactive fireworks and particle effects.
+- **requestAnimationFrame()** – Smooth animation rendering.
+- **Google Fonts** – Poppins typography.
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-new-year-countdown/
-├── index.html   # Page layout and countdown markup
-├── style.css    # Styling, dark theme, and responsive typography
-├── script.js    # Countdown logic and canvas fireworks animation
+NewYear-27-Timer/
+│
+├── index.html
+├── style.css
+├── script.js
 └── README.md
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
-1. Clone the repository
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/DevSood12/NewYear-27-Timer.git
+```
 
-2. Navigate to the project folder
+### 2. Navigate to the project directory
+
+```bash
 cd NewYear-27-Timer
+```
 
+### 3. Run the project
 
+Open `index.html` in your browser or use the Live Server extension in VS Code.
+
+No build tools or external JavaScript dependencies are required.
+
+## 🎮 How to Use
+
+1. Open the website.
+2. Watch the live countdown to New Year 2027.
+3. Click anywhere on the screen to launch colourful fireworks.
+4. Enjoy the automatic fireworks celebration when the countdown reaches zero.
+5. Celebrate with the Happy New Year greeting! 🎆
+
+## 🌐 Live Demo
+
+[View Live Website](https://devsood12.github.io/NewYear-27-Timer/)
+
+## 👨‍💻 Author
+
+**Dev Sood**
+
+- GitHub: [DevSood12](https://github.com/DevSood12)
+
+---
+
+Made with ❤️ and fireworks to welcome 2027! 🎆🥳
