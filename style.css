@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #050614;
+  color: #fff;
+}
+
+#sky {
+  position: fixed;
+  inset: 0;
+}
+
+.content {
+  position: relative;
+  text-align: center;
+  pointer-events: none;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  margin-bottom: 24px;
+}
+
+.timer {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.timer div {
+  width: 120px;
+  padding: 18px 0;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.timer span {
+  display: block;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffd43b;
+}
+
+.timer small {
+  opacity: 0.7;
+}
+
+p {
+  margin-top: 24px;
+  opacity: 0.7;
+}
