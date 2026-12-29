@@ -1,4 +1,4 @@
-const target = new Date("2027-01-01T00:00:00"); 
+const target = new Date("2027-01-01T00:00:00");
 const title = document.getElementById("title");
 const days = document.getElementById("days");
 const hours = document.getElementById("hours");
@@ -12,11 +12,13 @@ const ctx = canvas.getContext("2d");
 let particles = [];
 
 function resize() {
-  canvas.width = innerWidth;
-  canvas.height = innerHeight;
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
 }
 resize();
-addEventListener("resize", resize);
+window.addEventListener("resize", resize);
+window.addEventListener("load", resize);
+window.addEventListener("orientationchange", resize);
 
 function firework(x, y) {
   const hue = Math.random() * 360;
@@ -43,7 +45,7 @@ function animate() {
     p.y += p.vy;
     p.vy += 0.05;
     p.life -= 0.012;
-    ctx.fillStyle = `hsla(${p.hue}, 100%, 60%, ${p.life})`;
+    ctx.fillStyle = `hsla(${p.hue}, 100%, 60%, ${Math.max(0, p.life)})`;
     ctx.fillRect(p.x, p.y, 3, 3);
   });
 
@@ -52,7 +54,9 @@ function animate() {
 }
 animate();
 
-addEventListener("click", (e) => firework(e.clientX, e.clientY));
+window.addEventListener("pointerdown", (e) => {
+  firework(e.clientX, e.clientY);
+});
 
 function tick() {
   const diff = target - new Date();
@@ -64,7 +68,10 @@ function tick() {
     seconds.textContent = "00";
     clearInterval(timer);
     setInterval(() => {
-      firework(Math.random() * innerWidth, Math.random() * innerHeight * 0.6);
+      firework(
+        Math.random() * window.innerWidth,
+        Math.random() * window.innerHeight * 0.6
+      );
     }, 600);
     return;
   }
